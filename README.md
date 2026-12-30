@@ -51,8 +51,9 @@ Em valor, o XGBoost detectou cerca de 74% do montante fraudado no teste
 
 ## Limiar de decisão e SHAP
 
-Testei baixar o limiar de 0,5 para 0,3 na validação, mas mantive 0,5:
-o recall não mudou (0,855) e os alarmes falsos subiram de 3 para 6.
+Testei baixar o limiar de 0,5 para 0,3 em um modelo XGBoost de validação,
+mas mantive 0,5: o recall não mudou (0,855) e os alarmes falsos subiram
+de 3 para 6.
 
 Na transação analisada com SHAP, o que mais empurrou para fraude foi a
 V14, seguida da V10 e da V12. Não é possível dizer o que elas representam
